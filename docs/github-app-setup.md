@@ -62,7 +62,7 @@ If you prefer Actions over the GitHub App, use the included workflow:
 
 ```bash
 # Already included at:
-.github/workflows/Thornward-scan.yml
+.github/workflows/thornward-scan.yml
 ```
 
 This workflow:

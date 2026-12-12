@@ -21,7 +21,7 @@ Part of the [Warble Army](https://github.com/warbletech/warble-army) flock · **
 | **CI pipeline** | GitHub Actions workflow to scan YAMLs on push/PR |
 | **HTML report viewer** | Offline scan report rendered in browser |
 
-Great for **`good-first-issue`** contributions: add fixtures, improve docs, fix scan scripts.
+Great for **`good first issue`** contributions: add fixtures, improve docs, fix scan scripts.
 
 ---
 
